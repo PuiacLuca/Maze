@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1776329447 source:c:\users\elev\desktop\puiac luca\project\main.cpp
+	<iostream>
+	<random>
+	<chrono>
+	<thread>
+
